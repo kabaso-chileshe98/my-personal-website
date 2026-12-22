@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Website</title>
+
+<style>
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #990000;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+  padding: 20px 10px 10px 10px;
+}
+
+h2 {
+  color: white;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 5px;
+  margin-top: 30px;
+}
+
+p, li {
+  color: white;
+  line-height: 1.6;
+}
+
+nav {
+  background-color: black;
+  padding: 12px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+nav a:hover {
+  color: yellow;
+}
+
+.container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 20px 40px 20px;
+}
+
+.about-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.profile-pic {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+}
+
+/* Project Card Styling */
+.project-card {
+  background-color: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 15px;
+}
+
+.project-card h3 {
+  color: yellow;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.project-btn {
+  display: inline-block;
+  margin-top: 10px;
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+  padding: 10px 16px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.project-btn:hover {
+  background-color: yellow;
+  color: black;
+  border-color: yellow;
+}
+
+/* Contact Form Styling */
+.contact-form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+}
+
+.contact-form label {
+  color: white;
+  font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+}
+
+.contact-form button {
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: yellow;
+  color: black;
+  border-color: yellow;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>WELCOME TO MY PERSONAL WEBSITE</h1>
+
+<nav>
+  <a href="#home">HOME</a>
+  <a href="#about">ABOUT ME</a>
+  <a href="#education">EDUCATION</a>
+  <a href="#hobbies">HOBBIES</a>
+  <a href="#skills">SKILLS</a>
+  <a href="#projects">PROJECTS</a>
+  <a href="#contact">CONTACT</a>
+</nav>
+
+<div class="container">
+
+  <h2 id="home">Home</h2>
+  <p>Hello! Welcome to my personal website.</p>
+
+  <h2 id="about">About Me</h2>
+  <div class="about-section">
+    <img src="profile.jpg" alt="Kabaso Chileshe" class="profile-pic">
+    <p>My name is Kabaso Chileshe. I am a student who enjoys learning new things.</p>
+  </div>
+
+  <h2 id="education">Education</h2>
+  <p>I am currently pursuing my education and developing my knowledge and skills.</p>
+
+  <h2 id="hobbies">My Hobbies</h2>
+  <ul>
+    <li>Reading</li>
+    <li>Studying</li>
+    <li>Listening to music</li>
+    <li>Learning new things</li>
+  </ul>
+
+  <h2 id="skills">My Skills</h2>
+  <ul>
+    <li>Communication</li>
+    <li>Computer skills</li>
+    <li>Teamwork and collaboration</li>
+  </ul>
+
+  <h2 id="projects">My Projects</h2>
+  <div class="project-card">
+    <h3>Kabaso Study Hub (AI Flashcards &amp; Quiz App)</h3>
+    <p>An interactive web app that turns PDFs, Word documents, and class notes into AI-generated multiple-choice quizzes and flashcards.</p>
+    <a href="https://kabaso-study.kabasochileshe98.workers.dev" target="_blank" class="project-btn">Open Study Hub &rarr;</a>
+  </div>
+
+  <h2 id="contact">Contact Me</h2>
+  <p>Email: <a href="mailto:kabasochileshe98@gmail.com" style="color: yellow;">kabasochileshe98@gmail.com</a></p>
+  <p>Phone number: <a href="tel:0778533330" style="color: yellow;">0778533330</a></p>
+
+  <form name="contact" method="POST" data-netlify="true" class="contact-form">
+    <input type="hidden" name="form-name" value="contact" />
+
+    <label for="name">Your Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+    <label for="email">Your Email</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+
+</div>
+
+</body>
+</html>
